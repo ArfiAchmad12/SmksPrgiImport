@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://www.smks-pgri-bandung.sch.id/sitemap.xml
